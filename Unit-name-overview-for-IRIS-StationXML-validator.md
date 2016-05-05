@@ -10,21 +10,23 @@ These rules are intended as conventions for the unit name values, not necessaril
 
 ## Common unit names
 
-These are the common unit names checked by the validator.  We expect this list to grow as needed and conform to the rules above.
+Below are the common unit names checked by the validator.  The values are between double quotes and are in a list format to reduce human error when transferring to code.  We expect this list to grow as needed and conform to the rules above.
 
-"M",
-"C",
-"NULL",
-"CELSIUS",
-"RAD",
-"COUNTS/(CM/SEC2)",
-"Pa",
-"MS",
-"COUNTS/MV",
+    "METER",
+    "M",
+    "SECOND",
+    "S",
+    "M/S",
+    "M/S**2"
+    "CELSIUS",
+    "PASCAL",
+    "PA",
+    "RADIAN",
+    "RAD",
+
+
+
 "KPA",
-"NM/S^-2",
-"MB",
-"M/S",
 "AMPERE",
 "MILLIBAR",
 "M/S**2",
@@ -32,7 +34,7 @@ These are the common unit names checked by the validator.  We expect this list t
 "USEC",
 "NANORADIANS",
 "NM/SEC",
-"PASCALS",
+
 "MM/HOUR",
 "M/M",
 "COUNTS",
@@ -47,9 +49,8 @@ These are the common unit names checked by the validator.  We expect this list t
 "NANOSTRAIN",
 "VOLTS",
 "KILOPASCALS",
-"NONE",
-"PA",
-"S",
+
+
 "RAD/SEC",
 "NM",
 "MILLIBARS",
@@ -78,6 +79,7 @@ These are the common unit names checked by the validator.  We expect this list t
 "SEC",
 "MICRORADIANS",
 “MICROSTRAIN"
+"NULL",
 
 ## SEED rules
 
