@@ -1,4 +1,4 @@
-The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for specifying unit names<sup>[1](#seed-rules)</sup>.  Furthermore there exist rules and rules and conventions for SI units<sup>[2](#si-rules)</sup>.  Combining these with common conventions and proper grammar we define a set of rules for validating unit names in StationXML documents as follows:
+The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for specifying unit names<sup>[1](#seed-rules)</sup>.  Furthermore there exist rules and rules and conventions for SI units<sup>[2](#si-references)</sup>.  Combining these with common conventions and proper grammar we define a set of rules for validating unit names in StationXML documents as follows:
 
 * Use SI units, base or derivative, and their standard abbreviations whenever possible.  Spell out and do not abbreviate non-SI units.
 * Exponents for powers are specified with <b>\*\*</b>, e.g. "M\*\*2"
@@ -8,7 +8,77 @@ The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for spe
 
 These rules are intended as conventions for the unit name values, not necessarily for the unit description values, which are typically more verbose.
 
-<span id="seedrules" />
+## Common unit names
+
+These are the common unit names checked by the validator.  We expect this list to grow as needed and conform to the rules above.
+
+"M",
+"C",
+"NULL",
+"CELSIUS",
+"RAD",
+"COUNTS/(CM/SEC2)",
+"Pa",
+"MS",
+"COUNTS/MV",
+"KPA",
+"NM/S^-2",
+"MB",
+"M/S",
+"AMPERE",
+"MILLIBAR",
+"M/S**2",
+"HECTOPASCAL",
+"USEC",
+"NANORADIANS",
+"NM/SEC",
+"PASCALS",
+"MM/HOUR",
+"M/M",
+"COUNTS",
+"RAD/S**2",
+"NANOTESLA",
+"COUNTS",
+"D",
+"M/S",
+"MM",
+"HZ",
+"CALIBRATION",
+"NANOSTRAIN",
+"VOLTS",
+"KILOPASCALS",
+"NONE",
+"PA",
+"S",
+"RAD/SEC",
+"NM",
+"MILLIBARS",
+"MINUTES",
+"DEGREES",
+"NONE.SPECIFIED",
+"PERCENT",
+"COUNTS",
+"NM/S**2",
+"U",
+"NM/S",
+"NT",
+"HPA",
+"TILT",
+"V",
+"COUNTS/V",
+"MBAR",
+"RADIANS",
+"A",
+"M/S",
+"GAPS",
+"URADIAN",
+"CM/S",
+"UNKNOWN",
+"RAD/S",
+"SEC",
+"MICRORADIANS",
+“MICROSTRAIN"
+
 ## SEED rules
 
 From the SEED 2.4 (August 2012) Manual, Blockette 43, field 4 (unit name) description:
