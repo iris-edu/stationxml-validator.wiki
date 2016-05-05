@@ -1,0 +1,9 @@
+Welcome to the StationXML-Validation wiki!
+
+## Overview
+
+The IRIS StationXML-Validator is a Java library and related command-line tool for validating [FDSN StationXML](http://www.fdsn.org/xml/station/) documents.  The purpose is ensure that the metadata is complete and formatted sufficiently for acceptance at the [IRIS DMC](http://ds.iris.edu/)
+
+## Convention for Units
+
+[[Subpage]]
