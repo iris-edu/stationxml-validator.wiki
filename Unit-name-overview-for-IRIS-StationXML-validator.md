@@ -1,4 +1,4 @@
-The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for specifying unit names<sup>[1](#seedrules)</sup>.  Furthermore there exist rules and rules and conventions for SI units<sup>[2](#sirules)</sup>.  Combining these with common conventions and proper grammar we define a set of rules for validating unit names in StationXML documents as follows:
+The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for specifying unit names<sup>[1](#seed-rules)</sup>.  Furthermore there exist rules and rules and conventions for SI units<sup>[2](#si-rules)</sup>.  Combining these with common conventions and proper grammar we define a set of rules for validating unit names in StationXML documents as follows:
 
 * Use SI units, base or derivative, and their standard abbreviations whenever possible.  Spell out and do not abbreviate non-SI units.
 * Exponents for powers are specified with <b>\*\*</b>, e.g. "M\*\*2"
@@ -26,9 +26,9 @@ From the SEED 2.4 (August 2012) Manual, Blockette 43, field 4 (unit name) descri
     Acceleration M/S**2
 
 
-## References
+## SI References
 
-<span id="sirules">Rules and style conventions from NIST/</span>: [http://physics.nist.gov/cuu/Units/checklist.html](http://physics.nist.gov/cuu/Units/checklist.html)
+Rules and style conventions from NIST/: [http://physics.nist.gov/cuu/Units/checklist.html](http://physics.nist.gov/cuu/Units/checklist.html)
 
 List of SI base and derivative units from NIST: [http://www.physics.nist.gov/cuu/Units/units.html](http://www.physics.nist.gov/cuu/Units/units.html)
 
