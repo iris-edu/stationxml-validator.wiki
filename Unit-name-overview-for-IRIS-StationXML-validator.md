@@ -34,6 +34,7 @@ Below are the common unit names checked by the validator.  The values are betwee
     "TESLA", "T", "NANOTESLA",
     "STRAIN", "M/M", "MICROSTRAIN",
     "GAP",
+    "REBOOT",
     "BIT",
     "BYTE",
     "PERCENT",
