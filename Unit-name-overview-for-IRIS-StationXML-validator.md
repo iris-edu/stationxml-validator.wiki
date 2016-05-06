@@ -39,7 +39,7 @@ Below are the common unit names checked by the validator.  The values are betwee
     "BYTE",
     "PERCENT",
     "COUNT",
-    "UNITLESS",
+    "UNITLESS"
 
 ## SEED rules
 
