@@ -8,4 +8,4 @@ The IRIS StationXML-Validator is a Java library and related command-line tool fo
 
 The Validator includes a rule to check the unit names specified in StationXML metadata.  The guidelines for unit names and the list of accepted names are available on the page below:
 
-[[Unit-name-overview-for-IRIS-StationXML-validator]]
+[[Unit name overview for IRIS StationXML validator]]
