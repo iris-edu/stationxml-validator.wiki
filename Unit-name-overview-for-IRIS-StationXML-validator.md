@@ -60,7 +60,7 @@ From the SEED 2.4 (August 2012) Manual, Blockette 43, field 4 (unit name) descri
 
 ## SI References
 
-Rules and style conventions from NIST/: [http://physics.nist.gov/cuu/Units/checklist.html](http://physics.nist.gov/cuu/Units/checklist.html)
+Rules and style conventions from NIST: [http://physics.nist.gov/cuu/Units/checklist.html](http://physics.nist.gov/cuu/Units/checklist.html)
 
 List of SI base and derivative units from NIST: [http://www.physics.nist.gov/cuu/Units/units.html](http://www.physics.nist.gov/cuu/Units/units.html)
 
