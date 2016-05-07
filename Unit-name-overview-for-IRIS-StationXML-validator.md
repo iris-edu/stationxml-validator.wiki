@@ -5,6 +5,7 @@ The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for spe
 * Use parentheses sparingly, only when FORTRAN-like precedence would not be correct.
 * Unit definitions are singular, not plural.
 * Unit prefixes should be spelled out if a base unit cannot be used, e.g. KILOMETERS.
+* Unit names should not mix symbols with full names, e.g. M/S and not METER/S nor M/SECOND.
 * Units should be compared case insensitive.  Historically, in SEED, they are upper case.
 
 These rules are intended as conventions for the unit name values, not necessarily for the unit description values, which are typically more verbose.
