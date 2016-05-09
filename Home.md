@@ -8,7 +8,7 @@ The IRIS StationXML-Validator is a Java library and related command-line tool fo
 
 The validator performs a number of tests 
 
-[[Validator tests]]
+[[Validation tests]]
 
 ## Convention for Units
 
