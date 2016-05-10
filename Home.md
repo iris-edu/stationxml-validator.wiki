@@ -6,7 +6,7 @@ The IRIS StationXML-Validator is a Java library and related command-line tool fo
 
 ## Validation tests
 
-The validator performs a number of tests 
+The validator performs a number of tests starting with validation with the StationXML schema followed by a number of other tests to ensure completeness sufficient for long-term archiving.  All tests with descriptions are listed on the page below:
 
 [[Validation tests]]
 
