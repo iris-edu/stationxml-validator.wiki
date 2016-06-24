@@ -1,4 +1,4 @@
-### NETWORK level validation rules
+#### NETWORK level validation rules
 
 101 -- Network code not null
 
@@ -10,7 +10,7 @@
 
 152 -- station epoch overlap is not allowed
 
-### STATION level validation rules
+#### STATION level validation rules
 
 201 -- Station code not null
 
@@ -32,7 +32,7 @@
 
 252 -- Channel epoch overlap not allowed
 
-CHANNEL level validation rules
+#### CHANNEL level validation rules
 
 301 -- Channel code must exist
 
@@ -56,7 +56,7 @@ CHANNEL level validation rules
 
 312 -- Calibration unit is invalid
 
-RESPONSE level validation rules
+#### RESPONSE level validation rules
 The following rules are considered for StationXML files which include a <Response> element (not to include LOG files)
 
 401 -- The 'number' attribute of Response::Stage element must start at 1 and be sequential
@@ -83,6 +83,38 @@ The following rules are considered for StationXML files which include a <Respons
 
 413 -- If the value of Stage::Decimation::Factor is > 1 then Stage::Decimation::Correction must be non-zero.
 
-# ### # ## 511 -- Input Units for Stage::Filter must come from approved list of unit names.
+511 -- Input Units for Stage::Filter must come from approved list of unit names.
 
-# ### # ## 512 -- OutputUnits for Stage::Filter must come from approved list of unit names.
+512 -- OutputUnits for Stage::Filter must come from approved list of unit names.
+
+| Code | Rule           | Test file |
+|:----:|----------------|:---------:|
+|      | **Network level validation**        |           |
+| 101  | logusage       |    N/A    |
+| 102  | timeseries     |           |
+| 103  | resp           |           |
+| 105  | evalresp       |           |
+| 152  | icab           |           |
+|      | **Station level validation         |           |
+| 201  | traveltime     |           |
+| 202  | flinnengdahl   |           |
+| 203  | virtualnetwork |           |
+| 205  | sacpz          |           |
+| 206  | restricted     |           |
+| 207  | fedcatalog     |           |
+| 209  | metadatachange |           |
+| 210  | event          |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
+| 251 | dataselect     |           |
