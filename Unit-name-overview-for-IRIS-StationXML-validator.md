@@ -12,7 +12,7 @@ These rules are intended as conventions for the unit name values, not necessaril
 
 ## Common unit names
 
-Below are the common unit names checked by the validator.  The values are between double quotes and are in a list format to reduce human error when transferring to code.  We expect this list to grow as needed and conform to the rules above.
+Below are the common unit names checked by the IRIS validator.  The values are between double quotes and are in a list format to reduce human error when transferring to code.  We expect this list to grow as needed and conform to the rules above.
 
     "METER", "M", "MILLIMETER", "NANOMETER",
     "M/S",
