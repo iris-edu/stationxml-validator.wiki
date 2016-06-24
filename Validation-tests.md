@@ -1,3 +1,7 @@
+The following chart outlines the various code numbers and associated rules used by the StationXML-Validation client.
+
+Also included are the filenames for test cases that correspond to a specific rule. 
+
 | Code | Rule           | Test file |
 |:----:|----------------|:---------:|
 |      | **Network level validation** | |
