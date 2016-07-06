@@ -5,13 +5,13 @@ Also included are the filenames for test cases that correspond to a specific rul
 | Error Code | Rule Description          |
 |:----:|----------------|
 |      | **Network level validation** |
-| 101  | Network code not null |
-| 102  | Network code too long, empty string, or invalid characters |
-| 103  | Network starttime required |
-| 105  | Network startDate < endDate when endDate available |
-| 152  | station epoch overlap is not allowed |
+| 101  | Network attribute 'code' cannot be null |
+| 102  | Network attribute 'code' must consist of a two-character string |
+| 103  | Network element 'startDate' is required |
+| 105  | Network element 'startDate' must occur before Network element 'endDate', if 'endDate' is available |
+| 152  | Station epochs cannot overlap in time |
 |      | **Station level validation** |
-| 201  | Station code not null |
+| 201  | Station attribute 'code' cannot be null |
 | 202  | Station code too long, empty string, or wrong characters |
 | 203  | Station startDate required |
 | 205  | Station startDate < endDate when endDate is available |
