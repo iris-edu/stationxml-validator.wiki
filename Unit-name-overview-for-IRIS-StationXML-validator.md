@@ -13,7 +13,6 @@ These rules are intended as conventions for the unit name values, not necessaril
 ## Common unit names
 
 Below are the common unit names checked by the IRIS validator.  The values are between double quotes and are in a list format to reduce human error when transferring to code.  We expect this list to grow as needed and conform to the rules above.
-[As of 2016-05-06]
 
     "METER", "M", "MILLIMETER", "NANOMETER",
     "M/S",
@@ -43,6 +42,7 @@ Below are the common unit names checked by the IRIS validator.  The values are b
     "COUNT",
     "UNITLESS"
 
+[As of 2016-05-06]
 ## SEED rules
 
 From the SEED 2.4 (August 2012) Manual, Blockette 43, field 4 (unit name) description:
