@@ -4,7 +4,7 @@ The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for spe
 * Exponents for powers are specified with <b>\*\*</b>, e.g. "M\*\*2".
 * Use parentheses sparingly, only when FORTRAN-like precedence would not be correct.
 * Unit definitions are singular, not plural.
-* Unit prefixes should be spelled out if a base unit cannot be used, e.g. KILOMETERS.
+* Unit prefixes should be spelled out if a base unit cannot be used, e.g. KILOMETER.
 * Unit names should not mix symbols and full names, use one or the other, e.g. use M/S or METER/SECOND but not METER/S or M/SECOND.
 * Units should be compared case insensitive.  Historically, in SEED, they are upper case.
 
