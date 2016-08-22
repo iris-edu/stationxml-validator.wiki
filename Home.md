@@ -42,9 +42,9 @@ The build the command line validator from source code you will need a working Ja
 
 1. Download source code and untar/unzip
 1. Change to the created StationXML-Validator-<version> directory
-1. `mvn install`
+1. `mvn clean install`
 1. `cd validation-client`
-1. `mvn clean assembly:assembly`, you can skip testing by adding `-Dmaven.test.skip=true`
 
-The resulting jar is under the _target_ directory, e.g. stationxml-validtor-<version>-jar-with-dependencies.jar
+
+The resulting jar is under the _target_ directory, e.g. stationxml-validtor-<version>.jar
 
