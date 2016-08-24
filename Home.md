@@ -40,7 +40,7 @@ The Validator includes a rule to check the unit names specified in StationXML me
 
 The build the command line validator from source code you will need a working Java Development Kit (JDK) and [Apache Maven](https://maven.apache.org/).  The validator can be built using these steps:
 
-1. Download source code and untar/unzip
+1. Download source code and untar/unzip, either a [release](https://github.com/iris-edu/StationXML-Validator/releases) or clone the repository
 1. Change to the created StationXML-Validator-<version> directory
 1. `mvn clean install`
 1. `cd validation-client/target`
