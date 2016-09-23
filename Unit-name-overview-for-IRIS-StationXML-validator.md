@@ -23,6 +23,7 @@ Below are the common unit names checked by the IRIS validator.  The values are b
     "hour",
     "radian", "rad", "microradian", "urad", "nanoradian", "nrad",
     "rad/s", "rad/s**2",
+    "degree", "deg",
     "kelvin", "K",
     "celsius", "degC",
     "candela", "cd",
