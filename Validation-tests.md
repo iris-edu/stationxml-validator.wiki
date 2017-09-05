@@ -22,17 +22,19 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 251  | Distance from station to channel must not exceed 1 km |
 | 252  | Channel epoch overlap not allowed |
 |      | **Channel level validation** |
-| 301  | Channel code must exist |
-| 302  | Channel code too long, empty string, or invalid characters |
+| 301  | Channel attribute 'code' cannot be null, must match [A-Za-z0-9\\*\\?]{1,3} |
+| 302  | Channel attribute 'location' cannot be null, must match ([A-Za-z0-9\\*\\?\\-\\ ]{1,2})?
 | 303  | Channel startDate is required |
 | 305  | Channel startDate < endDate when endDate available |
 | 306  | Channel latitude is invalid |
 | 307  | Channel longitude is invalid |
 | 308  | Channel depth is required |
 | 309  | Channel azimuth is invalid |
-| 310  | Channel sensor cannot be null |
+| 310  | If Channel sample rate = 0, no Response should be included|
 | 311  | Channel sensor description cannot be null/empty |
 | 312  | Calibration unit is invalid |
+| 314  | Invalid Dip value |
+| 315  | Invalid channel orientation |
 |      | **Response level validation** |
 | 401  | The 'number' attribute of Response::Stage element must start at 1 and be sequential |
 | 402  | The element <InputUnits> of a stage must match the element <OutputUnits> of the preceding stage, except for stages 0 or 1. |
