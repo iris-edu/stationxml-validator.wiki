@@ -62,7 +62,7 @@ From the SEED 2.4 (August 2012) Manual, Blockette 43, field 4 (unit name) descri
     do not abbreviate non-SI units. For reasons of convertibility, abbreviations
     are represented in uppercase although this is not SI convention.
 
-    Units of ground motion are typically de ned as:
+    Units of ground motion are typically denoted as:
     Displacement M
     Velocity M/S
     Acceleration M/S**2
