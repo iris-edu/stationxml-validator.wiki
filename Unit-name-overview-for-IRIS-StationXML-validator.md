@@ -52,7 +52,7 @@ Below are the common unit names checked by the IRIS validator.  The values are b
 [As of 2016-09-22]
 ## SEED rules
 
-From the SEED 2.4 (August 2012) Manual, Blockette 43, field 4 (unit name) description:
+From the SEED 2.4 (August 2012) Manual, Blockette 34, field 4 (unit name) description:
 
     The basic unit name, formatted as FORTRAN-like equations with all alphabetic
     characters in upper case. Specify exponents by the “**” format, and use parentheses
@@ -62,7 +62,7 @@ From the SEED 2.4 (August 2012) Manual, Blockette 43, field 4 (unit name) descri
     do not abbreviate non-SI units. For reasons of convertibility, abbreviations
     are represented in uppercase although this is not SI convention.
 
-    Units of ground motion are typically denoted as:
+    Units of ground motion are typically defined as:
     Displacement M
     Velocity M/S
     Acceleration M/S**2
