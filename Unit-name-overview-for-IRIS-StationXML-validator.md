@@ -26,7 +26,7 @@ Below are the common unit names checked by the IRIS validator.  The values are b
     "degree", "degrees", "deg",
     "kelvin", "K",
     "celsius", "degC",
-    %"candela", "cd",
+    "candela", "cd",
     "pascal", "pascals", "Pa", "kilopascal", "kilopascals", "kPa", "hectopascal", "hectopascals", "hPa",
     "bar", "bars", "millibar", "millibars", "mbar",
     "ampere", "amperes", "A", "milliamp", "milliamps", "mA",
@@ -76,5 +76,3 @@ Rules and style conventions from NIST: [http://physics.nist.gov/cuu/Units/checkl
 List of SI base and derivative units from NIST: [http://www.physics.nist.gov/cuu/Units/units.html](http://www.physics.nist.gov/cuu/Units/units.html)
 
 Wikipedia page for SI units: [https://en.wikipedia.org/wiki/International_System_of_Units](https://en.wikipedia.org/wiki/International_System_of_Units)
-
-  
