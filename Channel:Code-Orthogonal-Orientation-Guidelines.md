@@ -1,4 +1,4 @@
-# Channel:Code Orientation Guidelines 
+# Channel:Code Orthogonal Orientation Guidelines 
 
 **Azimuth: degrees from north, clockwise.**   
 **Dip: degrees from horizontal.**
