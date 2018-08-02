@@ -49,7 +49,7 @@ Also included are the filenames for test cases that correspond to a specific rul
 |      | **`Channel Orientation Errors`** ||||
 | 330  | Azimuth must be assigned a value between 0 and 360. ||||
 | 331  | Dip must be assigned a value between -90 and 90. ||||
-| 332  | Channel:Azimuth and or Channel:Dip do not correspond, within 5 degrees of tolerance, to last digit of orthogonal Channel:Code.<br/>Z — Dip -90, Azimuth 0 degrees (Reversed: Dip 90, Azimuth 0 degrees).<br/>N — Dip 0, Azimuth 0 degrees (Reversed: Dip 0, Azimuth 180 degrees).<br/>E — Dip 0, Azimuth 90 degrees (Reversed: Dip 0, Azimuth 270 degrees).<br/>If these convention are not true, assign last digit of Channel:Code as 1, 2, 3. ||||
+| 332  | Channel:Azimuth and or Channel:Dip do not correspond, within 5 degrees of tolerance, to last digit of [orthogonal Channel:Code](https://github.com/iris-edu/StationXML-Validator/wiki/_new#orthogonal-orientations). ||||
 ||||||
 |      | **Response Level Validation** |
 |      | **`Response Stage Errors`** ||||
