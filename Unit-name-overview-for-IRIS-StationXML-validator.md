@@ -26,7 +26,7 @@ Below are the common unit names checked by the IRIS validator.  The values are b
     "degree", "degrees", "deg",
     "kelvin", "K",
     "celsius", "degC",
-    "candela", "cd",
+    %"candela", "cd",
     "pascal", "pascals", "Pa", "kilopascal", "kilopascals", "kPa", "hectopascal", "hectopascals", "hPa",
     "bar", "bars", "millibar", "millibars", "mbar",
     "ampere", "amperes", "A", "milliamp", "milliamps", "mA",
