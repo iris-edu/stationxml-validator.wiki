@@ -1,4 +1,5 @@
 # Channel:Code Orthogonal Orientation Guidelines 
+From the SEED 2.4 (August 2012) Manual, Appendix A
 
 **Azimuth: degrees from north, clockwise.**   
 **Dip: degrees from horizontal.**
