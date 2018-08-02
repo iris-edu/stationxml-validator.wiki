@@ -26,26 +26,32 @@ Also included are the filenames for test cases that correspond to a specific rul
 |      | **`Station Position Errors`** ||||
 | 220  | Station:Latitude must be assigned a value that is not 0 and between -90 and 90. ||||
 | 221  | Station:Longitude must be assigned a value that is not 0 and between -180 and 180. ||||
-| 210  | Station elevation must be equal to or above Channel elevation |
-| 251  | Distance from station to channel must not exceed 1 km |
-| 252  | Channel epoch overlap not allowed |
+| 222  | Station:Position must be within 1 km of all subordinate Channel:Position. ||||
+| 223  | Station:Elevation must be within 1 km of all subordinate Channel:Elevation. ||||
 ||||||
 |      | **Channel level validation** ||||
 |      | **`Channel Definition Errors`** ||||
 | 301  | Channel:Code must be assigned a string consisting of 1-3 uppercase characters A-Z and or numeric characters 0-9. ||||
 | 302  | Channel:locationCode must be unassigned or be assigned a string consisting of 1-3 uppercase characters A-Z and or numeric characters 0-9.||||
-| 303  | CalibrationUnits:Name is not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator). |
-| 305  | Channel startDate < endDate when endDate available |
-| 306  | Channel latitude is invalid |
-| 307  | Channel longitude is invalid |
-| 308  | Channel depth is required |
-| 309  | Channel azimuth is invalid |
-| 310  | If Channel sample rate = 0, no Response should be included|
-| 311  | Channel sensor description cannot be null/empty |
-| 312  | Calibration unit is invalid |
-| 314  | Invalid Dip value |
-| 315  | Invalid channel orientation |
-|      | **Response level validation** |
+| 303  | CalibrationUnits:Name is not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator). ||||
+| 304  | Channel:Sensor:Description cannot be null. ||||
+| 305  | If Channel:SampleRate equals 0 then Response information should not be included. ||||
+||||||
+|      | **`Channel Time Errors`** ||||
+| 310  | Channel:startDate is required. ||||
+| 311  | Channel:startDate must occur before Channel:endDate if Channel:endDate is available. ||||
+||||||
+|      | **`Channel Position Errors`** ||||
+| 320  | Channel:Latitude must be assigned a value that is not 0 and between -90 and 90. ||||
+| 321  | Channel:Longitude must be assigned a value that is not 0 and between -180 and 180. ||||
+| 322  | Channel:Depth must be assigned a value. ||||
+||||||
+|      | **`Channel Orientation Errors`** ||||
+| 330  | Azimuth must be assigned a value between 0 and 360. ||||
+| 331  | Dip must be assigned a value between -90 and 90. ||||
+| 332  | Channel:Azimuth and or Channel:Dip do not correspond, within 5 degrees of tolerance, to last digit of orthogonal Channel:Code.<br/>Z — Dip -90, Azimuth 0 degrees (Reversed: Dip 90, Azimuth 0 degrees)<br/>N — Dip 0, Azimuth 0 degrees (Reversed: Dip 0, Azimuth 180 degrees)<br/>E — Dip 0, Azimuth 90 degrees (Reversed: Dip 0, Azimuth 270 degrees<br/>If these convention are not true, assign last digit of Channel:Code as 1, 2, 3. ||||
+||||||
+|      | **Response Level Validation** |
 | 401  | The 'number' attribute of Response::Stage element must start at 1 and be sequential |
 | 402  | The element <InputUnits> of a stage must match the element <OutputUnits> of the preceding stage, except for stages 0 or 1. |
 | 403  | The element StageGain::Value or InstrumentSensitivity::Value must be non-zero. |
