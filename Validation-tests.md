@@ -1,3 +1,72 @@
+# Rule Set Developed 08/2018
+The following chart outlines the various code numbers and associated rules used by the StationXML-Validator.
+Also included are the filenames for test cases that correspond to a specific rule. 
+
+| Error Code | Rule Description          | Restrictions | Test Case Pass | Test Case Fail |
+|:----:|----------------|----------------|:----------------:|:----------------:|
+|      | **Network Level Validation**     ||||
+|      | **`Network Definition Errors`** ||||
+| 101  | Network:Code must be assigned a string consisting of 1-2 uppercase characters A-Z and or numeric characters 0-9. ||||
+||||||
+|      | **`Network Time Errors`** ||||
+| 110  | Network:startDate is required. ||||
+| 111  | Network:startDate must occur before Network:endDate if Network:endDate is available. ||||
+| 112  | Network:Epoch must encompass all subordinate Station:Epoch [Epoch=startDate-endDate]. ||||
+||||||
+|      | **Station Level Validation** ||||
+|      | **`Station Definition Errors`** ||||
+| 201  | Station:Code must be assigned a string consisting of 1-5 uppercase characters A-Z and or numeric characters 0-9. ||||
+||||||
+|      | **`Station Time Errors`** ||||
+| 210  | Station:startDate is required. ||||
+| 211  | Station:startDate must occur before Station:endDate if Station:endDate is available. ||||
+| 212  | Station:Epoch must encompass all subordinate Channel:Epoch [Epoch=startDate-endDate]. ||||
+| 213  | Station:CreationDate is required. ||||
+||||||
+|      | **`Station Position Errors`** ||||
+| 220  | Station:Latitude must be assigned a value that is not 0 and between -90 and 90. ||||
+| 221  | Station:Longitude must be assigned a value that is not 0 and between -180 and 180. ||||
+| 210  | Station elevation must be equal to or above Channel elevation |
+| 251  | Distance from station to channel must not exceed 1 km |
+| 252  | Channel epoch overlap not allowed |
+||||||
+|      | **Channel level validation** ||||
+|      | **`Channel Definition Errors`** ||||
+| 301  | Channel:Code must be assigned a string consisting of 1-3 uppercase characters A-Z and or numeric characters 0-9. ||||
+| 302  | Channel:locationCode must be unassigned or be assigned a string consisting of 1-3 uppercase characters A-Z and or numeric characters 0-9.||||
+| 303  | CalibrationUnits:Name is not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator). |
+| 305  | Channel startDate < endDate when endDate available |
+| 306  | Channel latitude is invalid |
+| 307  | Channel longitude is invalid |
+| 308  | Channel depth is required |
+| 309  | Channel azimuth is invalid |
+| 310  | If Channel sample rate = 0, no Response should be included|
+| 311  | Channel sensor description cannot be null/empty |
+| 312  | Calibration unit is invalid |
+| 314  | Invalid Dip value |
+| 315  | Invalid channel orientation |
+|      | **Response level validation** |
+| 401  | The 'number' attribute of Response::Stage element must start at 1 and be sequential |
+| 402  | The element <InputUnits> of a stage must match the element <OutputUnits> of the preceding stage, except for stages 0 or 1. |
+| 403  | The element StageGain::Value or InstrumentSensitivity::Value must be non-zero. |
+| 405  | If Channel sample rate = 0, no Response should be included. |
+| 406  | If Channel sample rate > 0, at least one stage must be included and be comprised of units, gain, and sample rate.     |
+| 407  | If Channel sample rate > 0, total instrument response must exist as either <InstrumentSensitivity> or <InstrumentResponse>. |
+| 408  | The value of Channel::SampleRate must be equal to the value of Decimation::InputSampleRate divided by Decimation::Factor of the final response stage. |
+| 409  | Response stages having Coefficient, FIR ResponseList or a PolesZeros with with transfer function type Digital, must include a Decimation element. |
+| 410  | Any FIR instrument type must include coefficient elements. |
+| 411  | InputUnits for Stage-Sensitivity must come from approved list of unit names. |
+| 412  | OutputUnits for Stage-Sensitivity must come from approved list of unit names. |
+| 413  | If the value of Stage::Decimation::Factor is > 1 then Stage::Decimation::Correction must be non-zero. |
+| 511  | Input Units for Stage::Filter must come from approved list of unit names. |
+| 512  | OutputUnits for Stage::Filter must come from approved list of unit names. |
+
+
+
+
+
+# Original Rule Set
+
 The following chart outlines the various code numbers and associated rules used by the StationXML-Validator.
 
 Also included are the filenames for test cases that correspond to a specific rule. 
