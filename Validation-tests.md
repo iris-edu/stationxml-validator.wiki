@@ -52,21 +52,25 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 332  | Channel:Azimuth and or Channel:Dip do not correspond, within 5 degrees of tolerance, to last digit of orthogonal Channel:Code.<br/>Z — Dip -90, Azimuth 0 degrees (Reversed: Dip 90, Azimuth 0 degrees).<br/>N — Dip 0, Azimuth 0 degrees (Reversed: Dip 0, Azimuth 180 degrees).<br/>E — Dip 0, Azimuth 90 degrees (Reversed: Dip 0, Azimuth 270 degrees).<br/>If these convention are not true, assign last digit of Channel:Code as 1, 2, 3. ||||
 ||||||
 |      | **Response Level Validation** |
-| 401  | The 'number' attribute of Response::Stage element must start at 1 and be sequential |
-| 402  | The element <InputUnits> of a stage must match the element <OutputUnits> of the preceding stage, except for stages 0 or 1. |
-| 403  | The element StageGain::Value or InstrumentSensitivity::Value must be non-zero. |
-| 405  | If Channel sample rate = 0, no Response should be included. |
-| 406  | If Channel sample rate > 0, at least one stage must be included and be comprised of units, gain, and sample rate.     |
-| 407  | If Channel sample rate > 0, total instrument response must exist as either <InstrumentSensitivity> or <InstrumentResponse>. |
-| 408  | The value of Channel::SampleRate must be equal to the value of Decimation::InputSampleRate divided by Decimation::Factor of the final response stage. |
-| 409  | Response stages having Coefficient, FIR ResponseList or a PolesZeros with with transfer function type Digital, must include a Decimation element. |
-| 410  | Any FIR instrument type must include coefficient elements. |
-| 411  | InputUnits for Stage-Sensitivity must come from approved list of unit names. |
-| 412  | OutputUnits for Stage-Sensitivity must come from approved list of unit names. |
-| 413  | If the value of Stage::Decimation::Factor is > 1 then Stage::Decimation::Correction must be non-zero. |
-| 511  | Input Units for Stage::Filter must come from approved list of unit names. |
-| 512  | OutputUnits for Stage::Filter must come from approved list of unit names. |
-
+|      | **`Response Stage Errors`** ||||
+| 401  | Stage:number must start at 1 and be sequential. ||||
+| 402  | Stage[N]:InputUnits:Name and/or  Stage[N]:OutputUnits:Name are not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator).||||
+| 403  | Stage[N]:InputUnits:Name must equal Stage[N-1]:OutputUnits:Name. ||||
+| 404  | Stage types FIR, Coefficient, or PolesZeros with transfer function type Digital must include Decimation and StageGain elements. ||||
+| 405  | Stage of type ResponseList cannot be the only stage available in a response. ||||
+||||||
+|      | **`Response InstrumentSensitivity and StageGain Errors`** ||||
+| 410  | InstrumentSensitivity:Value cannot be assigned 0 or Null. ||||
+| 411  | InstrumentSensitivity:Frequency must be less than Channel:SampleRate/2 [Nyquist Frequency]. ||||
+| 412  | InstrumentSensitivity:Value must equal the product of all StageGain:Value if all StageGain:Frequency are equal to InstrumentSensitivity:Frequency [Normalization Frequency]. ||||
+| 413  | StageGain:Value cannot be assigned 0 or Null. ||||
+| 414  | If Stage[N] of type PolesZeros contains a Zero where both Real and Imaginary components equal 0 then InstrumentSensitivity:Frequency cannot equal 0 and Stage[N]:StageGain:Frequency cannot equal 0. ||||
+||||||
+|      | **`Response Decimation Errors`** ||||
+| 420  | A Response must contain at least one instance of Response:Stage:Decimation. ||||
+| 421  | Stage[Final]:Decimation:InputSampleRate divided by Stage[Final]:Decimation:Factor must equal Channel:SampleRate. ||||
+| 422  | Stage[N]:Decimation:InputSampleRate must equal Stage[N-1]:Decimation:InputSampleRate divided by Stage[N-1]:Decimation:Factor. ||||
+||||||
 
 
 
