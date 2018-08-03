@@ -24,10 +24,10 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 213  | Station:CreationDate is required. ||||
 ||||||
 |      | **`Station Position Errors`** ||||
-| 220  | Station:Latitude must be assigned a value that is not 0 and between -90 and 90. ||[F1_220](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/F1_220.xml)||
-| 221  | Station:Longitude must be assigned a value that is not 0 and between -180 and 180. ||[F1_221](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/F1_221.xml)||
-| 222  | Station:Position must be within 1 km of all subordinate Channel:Position. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_222](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/F1_222.xml)||
-| 223  | Station:Elevation must be within 1 km of all subordinate Channel:Elevation. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_223](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/F1_223.xml)||
+| 220  | Station:Latitude must be assigned a value that is not 0 and between -90 and 90. ||[F1_220](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_220.xml)||
+| 221  | Station:Longitude must be assigned a value that is not 0 and between -180 and 180. ||[F1_221](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_221.xml)||
+| 222  | Station:Position must be within 1 km of all subordinate Channel:Position. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_222](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_222.xml)||
+| 223  | Station:Elevation must be within 1 km of all subordinate Channel:Elevation. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_223](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_223.xml)||
 ||||||
 |      | **Channel level validation** ||||
 |      | **`Channel Definition Errors`** ||||
