@@ -47,27 +47,27 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 322  | Channel:Depth must be assigned a value. ||||
 ||||||
 |      | **`Channel Orientation Errors`** ||||
-| 330  | Azimuth must be assigned a value between 0 and 360. ||||
-| 331  | Dip must be assigned a value between -90 and 90. ||||
-| 332  | Channel:Azimuth and or Channel:Dip do not correspond, within 5 degrees of tolerance, to last digit of [orthogonal Channel:Code](https://github.com/iris-edu/StationXML-Validator/wiki/Channel:Code-Orthogonal-Orientation-Guidelines#orthogonal-orientations). ||||
+| 330  | Azimuth must be assigned a value between 0 and 360. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 331  | Dip must be assigned a value between -90 and 90. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 332  | Channel:Azimuth and or Channel:Dip do not correspond, within 5 degrees of tolerance, to last digit of [orthogonal Channel:Code](https://github.com/iris-edu/StationXML-Validator/wiki/Channel:Code-Orthogonal-Orientation-Guidelines#orthogonal-orientations). |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 ||||||
 |      | **Response Level Validation** |
 |      | **`Response Stage Errors`** ||||
-| 401  | Stage:number must start at 1 and be sequential. ||||
-| 402  | Stage[N]:InputUnits:Name and/or  Stage[N]:OutputUnits:Name are not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator).||||
-| 403  | Stage[N]:InputUnits:Name must equal Stage[N-1]:OutputUnits:Name. ||||
-| 404  | Stage types FIR, Coefficient, or PolesZeros with transfer function type Digital must include Decimation and StageGain elements. ||||
-| 405  | Stage of type ResponseList cannot be the only stage available in a response. ||||
+| 401  | Stage:number must start at 1 and be sequential. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 402  | Stage[N]:InputUnits:Name and/or  Stage[N]:OutputUnits:Name are not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator).|[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 403  | Stage[N]:InputUnits:Name must equal Stage[N-1]:OutputUnits:Name. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 404  | Stage types FIR, Coefficient, or PolesZeros with transfer function type Digital must include Decimation and StageGain elements. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 405  | Stage of type ResponseList cannot be the only stage available in a response. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 ||||||
 |      | **`Response InstrumentSensitivity and StageGain Errors`** ||||
-| 410  | InstrumentSensitivity:Value cannot be assigned 0 or Null. ||||
-| 411  | InstrumentSensitivity:Frequency must be less than Channel:SampleRate/2 [Nyquist Frequency]. ||||
-| 412  | InstrumentSensitivity:Value must equal the product of all StageGain:Value if all StageGain:Frequency are equal to InstrumentSensitivity:Frequency [Normalization Frequency]. ||||
-| 413  | StageGain:Value cannot be assigned 0 or Null. ||||
-| 414  | If Stage[N] of type PolesZeros contains a Zero where both Real and Imaginary components equal 0 then InstrumentSensitivity:Frequency cannot equal 0 and Stage[N]:StageGain:Frequency cannot equal 0. ||||
+| 410  | InstrumentSensitivity:Value cannot be assigned 0 or Null. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 411  | InstrumentSensitivity:Frequency must be less than Channel:SampleRate/2 [Nyquist Frequency]. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 412  | InstrumentSensitivity:Value must equal the product of all StageGain:Value if all StageGain:Frequency are equal to InstrumentSensitivity:Frequency [Normalization Frequency]. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 413  | StageGain:Value cannot be assigned 0 or Null. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 414  | If Stage[N] of type PolesZeros contains a Zero where both Real and Imaginary components equal 0 then InstrumentSensitivity:Frequency cannot equal 0 and Stage[N]:StageGain:Frequency cannot equal 0. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 ||||||
 |      | **`Response Decimation Errors`** ||||
-| 420  | A Response must contain at least one instance of Response:Stage:Decimation. ||||
-| 421  | Stage[Final]:Decimation:InputSampleRate divided by Stage[Final]:Decimation:Factor must equal Channel:SampleRate. ||||
-| 422  | Stage[N]:Decimation:InputSampleRate must equal Stage[N-1]:Decimation:InputSampleRate divided by Stage[N-1]:Decimation:Factor. ||||
+| 420  | A Response must contain at least one instance of Response:Stage:Decimation. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 421  | Stage[Final]:Decimation:InputSampleRate divided by Stage[Final]:Decimation:Factor must equal Channel:SampleRate. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 422  | Stage[N]:Decimation:InputSampleRate must equal Stage[N-1]:Decimation:InputSampleRate divided by Stage[N-1]:Decimation:Factor. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 ||||||
