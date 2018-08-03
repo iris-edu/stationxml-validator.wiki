@@ -2,7 +2,7 @@
 The following chart outlines the various code numbers and associated rules used by the StationXML-Validator.
 Also included are the filenames for test cases that correspond to a specific rule. 
 
-| Error Code | Rule Description          | Restrictions | Test Case Pass | Test Case Fail |
+| Error Code | Rule Description          | Restrictions | Test Case Fail | Test Case Pass |
 |:----:|----------------|---------|:---------:|:---------:|
 |      | **Network Level Validation**     ||||
 |      | **`Network Definition Errors`** ||||
@@ -60,7 +60,7 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 405  | Stage of type ResponseList cannot be the only stage available in a response. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 ||||||
 |      | **`Response InstrumentSensitivity and StageGain Errors`** ||||
-| 410  | InstrumentSensitivity:Value cannot be assigned 0 or Null. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 410  | InstrumentSensitivity:Value cannot be assigned 0 or Null. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_410](https://service.iris.edu/fdsnws/station/1/query?net=GE&sta=LVC&loc=10&cha=HHE&starttime=2018-01-01T01:00:00&level=response&format=xml&includecomments=true&nodata=404), [F2_410](https://service.iris.edu/fdsnws/station/1/query?net=II&sta=BFO&loc=00&cha=LA1&starttime=2018-01-01T00:00:00&level=response&format=xml&includecomments=true&nodata=404)||
 | 411  | InstrumentSensitivity:Frequency must be less than Channel:SampleRate/2 [Nyquist Frequency]. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 | 412  | InstrumentSensitivity:Value must equal the product of all StageGain:Value if all StageGain:Frequency are equal to InstrumentSensitivity:Frequency [Normalization Frequency]. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 | 413  | StageGain:Value cannot be assigned 0 or Null. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
