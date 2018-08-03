@@ -33,7 +33,7 @@ Also included are the filenames for test cases that correspond to a specific rul
 |      | **`Channel Definition Errors`** ||||
 | 301  | Channel:Code must be assigned a string consisting of 1-3 uppercase characters A-Z and or numeric characters 0-9. ||||
 | 302  | Channel:locationCode must be unassigned or be assigned a string consisting of 1-3 uppercase characters A-Z and or numeric characters 0-9.||||
-| 303  | CalibrationUnits:Name is not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator). ||||
+| 303  | CalibrationUnits:Name is not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator). ||[F1_303](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_303)||
 | 304  | Channel:Sensor:Description cannot be null. ||||
 | 305  | If Channel:SampleRate equals 0 then Response information should not be included. ||||
 ||||||
@@ -42,12 +42,12 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 311  | Channel:startDate must occur before Channel:endDate if Channel:endDate is available. ||||
 ||||||
 |      | **`Channel Position Errors`** ||||
-| 320  | Channel:Latitude must be assigned a value that is not 0 and between -90 and 90. ||||
-| 321  | Channel:Longitude must be assigned a value that is not 0 and between -180 and 180. ||||
+| 320  | Channel:Latitude must be assigned a value that is not 0 and between -90 and 90. ||[F1_320](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_320.xml)||
+| 321  | Channel:Longitude must be assigned a value that is not 0 and between -180 and 180. ||[F1_321](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_321.xml)||
 | 322  | Channel:Depth must be assigned a value. ||||
 ||||||
 |      | **`Channel Orientation Errors`** ||||
-| 330  | Azimuth must be assigned a value between 0 and 360. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 330  | Azimuth must be assigned a value between 0 and 360. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_330](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_330.xml)||
 | 331  | Dip must be assigned a value between -90 and 90. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 | 332  | Channel:Azimuth and or Channel:Dip do not correspond, within 5 degrees of tolerance, to last digit of [orthogonal Channel:Code](https://github.com/iris-edu/StationXML-Validator/wiki/Channel:Code-Orthogonal-Orientation-Guidelines#orthogonal-orientations). |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 ||||||
