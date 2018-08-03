@@ -14,3 +14,4 @@ If orthogonal instrument orientations are not within a 5 degree tolerance of N,E
 ## Non-traditional Orthogonal Orientations
 <br/>1 — Channel Azimuth is greater than 5 degrees from north (Reversed: south).<br/>2 — Channel Azimuth is greater than 5 degrees from east (Reversed: west).<br/>3 — Channel Dip is greater than 5 degrees from vertical.
 
+[2018-08-02]
