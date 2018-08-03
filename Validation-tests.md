@@ -24,10 +24,10 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 213  | Station:CreationDate is required. ||||
 ||||||
 |      | **`Station Position Errors`** ||||
-| 220  | Station:Latitude must be assigned a value that is not 0 and between -90 and 90. ||||
-| 221  | Station:Longitude must be assigned a value that is not 0 and between -180 and 180. ||||
-| 222  | Station:Position must be within 1 km of all subordinate Channel:Position. ||||
-| 223  | Station:Elevation must be within 1 km of all subordinate Channel:Elevation. ||||
+| 220  | Station:Latitude must be assigned a value that is not 0 and between -90 and 90. ||[F1_220](https://service.iris.edu/fdsnws/station/1/query?net=NC&sta=IRGMT&starttime=2005-08-20T20:00:00&level=response&format=xml&includecomments=true&nodata=404)||
+| 221  | Station:Longitude must be assigned a value that is not 0 and between -180 and 180. ||[F1_221](https://service.iris.edu/fdsnws/station/1/query?net=NC&sta=IRGMT&starttime=2005-08-20T20:00:00&level=response&format=xml&includecomments=true&nodata=404)||
+| 222  | Station:Position must be within 1 km of all subordinate Channel:Position. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_222](https://service.iris.edu/fdsnws/station/1/query?net=AV&sta=CETU&cha=EHZ&starttime=2009-08-20T20:00:00&level=response&format=xml&includecomments=true&nodata=404)||
+| 223  | Station:Elevation must be within 1 km of all subordinate Channel:Elevation. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_223](https://service.iris.edu/fdsnws/station/1/query?net=ER&sta=HOO&cha=EHZ&starttime=2009-08-20T20:00:00&level=response&format=xml&includecomments=true&nodata=404)|
 ||||||
 |      | **Channel level validation** ||||
 |      | **`Channel Definition Errors`** ||||
