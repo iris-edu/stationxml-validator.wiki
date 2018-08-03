@@ -53,7 +53,7 @@ Also included are the filenames for test cases that correspond to a specific rul
 ||||||
 |      | **Response Level Validation** |
 |      | **`Response Stage Errors`** ||||
-| 401  | Stage:number must start at 1 and be sequential. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
+| 401  | Stage:number must start at 1 and be sequential. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_401](https://service.iris.edu/fdsnws/station/1/query?net=GB&sta=CWF&cha=BHE&starttime=2005-08-20T20:00:00&level=response&format=xml&includecomments=true&nodata=404)||
 | 402  | Stage[N]:InputUnits:Name and/or  Stage[N]:OutputUnits:Name are not defined in [Unit name overview for IRIS StationXML validator](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator).|[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 | 403  | Stage[N]:InputUnits:Name must equal Stage[N-1]:OutputUnits:Name. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
 | 404  | Stage types FIR, Coefficient, or PolesZeros with transfer function type Digital must include Decimation and StageGain elements. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|||
