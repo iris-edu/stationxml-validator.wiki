@@ -6,11 +6,11 @@ Also included are the filenames for test cases that correspond to a specific rul
 |:----:|----------------|------|:---------:|:---------:|
 |      | **Network Level Validation**     ||||
 |      | **`Network Definition Errors`** ||||
-| 101  | Network:Code must be assigned a string consisting of 1-2 uppercase characters A-Z and or numeric characters 0-9. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 101  | Network:Code must be assigned a string consisting of 1-2 uppercase characters A-Z and or numeric characters 0-9. ||[F1_101](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_101.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Network Time Errors`** ||||
-| 110  | Network:startDate is required. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 111  | Network:startDate must occur before Network:endDate if Network:endDate is available. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 110  | Network:startDate is required. ||[F1_110](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_110.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 111  | Network:startDate must occur before Network:endDate if Network:endDate is available. ||[F1_111](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_111.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 112  | Network:Epoch must encompass all subordinate Station:Epoch [Epoch=startDate-endDate]. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **Station Level Validation** ||||
