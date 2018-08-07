@@ -2,8 +2,8 @@
 The following chart outlines the various code numbers and associated rules used by the StationXML-Validator.
 Also included are the filenames for test cases that correspond to a specific rule. 
 
-| Error Code | Rule Description          | Restrictions | Test Case Fail | Test Case Pass | Dependencies|
-|:----:|----------------|---|:--------:|:--------:|:------:|
+| Error Code | Rule Description          | Restrictions/ Dependencies | Test Case Fail | Test Case Pass |
+|:----:|----------------|---|:--------:|:--------:|
 |      | **Network Level Validation**     ||||
 |      | **`Network Definition Errors`** ||||
 | 101  | Network:Code must be assigned a string consisting of 1-2 uppercase characters A-Z and or numeric characters 0-9. ||[F1_101](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_101.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
@@ -67,7 +67,7 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 414  | If Stage[N] of type PolesZeros contains a Zero where both Real and Imaginary components equal 0 then InstrumentSensitivity:Frequency cannot equal 0 and Stage[N]:StageGain:Frequency cannot equal 0. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_414](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Response_400/F1_414.xml), [F2_414](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Response_400/F2_414.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Response Decimation Errors`** ||||
-| 420  | A Response must contain at least one instance of Response:Stage:Decimation. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|404|
+| 420  | A Response must contain at least one instance of Response:Stage:Decimation. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel), 404||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 421  | Stage[Final]:Decimation:InputSampleRate divided by Stage[Final]:Decimation:Factor must equal Channel:SampleRate. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 422  | Stage[N]:Decimation:InputSampleRate must equal Stage[N-1]:Decimation:InputSampleRate divided by Stage[N-1]:Decimation:Factor. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
