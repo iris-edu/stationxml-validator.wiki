@@ -18,9 +18,9 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 201  | Station:Code must be assigned a string consisting of 1-5 uppercase characters A-Z and or numeric characters 0-9. ||[F1_201](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_201.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Station Time Errors`** ||||
-| 210  | Station:startDate is required. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 210  | Station:startDate is required. ||[F1_210](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_210.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 211  | Station:startDate must occur before Station:endDate if Station:endDate is available. ||[F1_211](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_211.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 212  | Station:Epoch must encompass all subordinate Channel:Epoch [Epoch=startDate-endDate]. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 212  | Station:Epoch must encompass all subordinate Channel:Epoch [Epoch=startDate-endDate]. ||[F1_212](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_212.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 213  | Station:CreationDate is required. ||[F1_213](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_213.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Station Position Errors`** ||||
