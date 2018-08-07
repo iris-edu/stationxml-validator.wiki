@@ -11,7 +11,7 @@ Also included are the filenames for test cases that correspond to a specific rul
 |      | **`Network Time Errors`** ||||
 | 110  | Network:startDate is required. ||[F1_110](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_110.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 111  | Network:startDate must occur before Network:endDate if Network:endDate is available. ||[F1_111](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_111.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 112  | Network:Epoch must encompass all subordinate Station:Epoch [Epoch=startDate-endDate]. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 112  | Network:Epoch must encompass all subordinate Station:Epoch [Epoch=startDate-endDate]. ||[F1_112](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_112.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **Station Level Validation** ||||
 |      | **`Station Definition Errors`** ||||
