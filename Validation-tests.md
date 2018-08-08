@@ -44,7 +44,6 @@ Also included are the filenames for test cases that correspond to a specific rul
 |      | **`Channel Position Errors`** ||||
 | 320  | Channel:Latitude must be assigned a value that is not 0 and between -90 and 90. ||[F1_320](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_320.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 321  | Channel:Longitude must be assigned a value that is not 0 and between -180 and 180. ||[F1_321](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_321.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 322  | Channel:Depth must be assigned a value. ||[F1_322](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_322.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Channel Orientation Errors`** ||||
 | 330  | Azimuth must be assigned a value between 0 and 360. |[C1](https://github.com/iris-edu/StationXML-Validator/wiki/Restrictions#channel)|[F1_330](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_330.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
