@@ -38,7 +38,6 @@ Also included are the filenames for test cases that correspond to a specific rul
 ||||||
 |      | **`Channel Time Errors`** ||||
 | 310  | Channel:startDate is required and must occur before Channel:endDate if Channel:endDate is available. ||[F1_310](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_310.xml), [F2_310](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F2_310.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 311  |  |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Channel Position Errors`** ||||
 | 320  | Channel:Latitude must be assigned a value that is not 0 and between -90 and 90. ||[F1_320](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_320.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
