@@ -2,7 +2,7 @@
 The following chart outlines the various code numbers and associated rules used by the StationXML-Validator.
 Also included are the filenames for test cases that correspond to a specific rule. 
 
-| Error Code | Rule Description          | Restrictions/ Dependencies | Test Case Fail | Test Case Pass |
+| Error Code | Rule Description          | Restrictions | Test Case Fail | Test Case Pass |
 |:----:|----------------|---|:-------:|:--------:|
 |      | **Network Level Validation**     ||||
 |      | **`Network Definition Errors`** ||||
