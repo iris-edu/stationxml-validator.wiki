@@ -9,8 +9,8 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 101  | Network:Code must be assigned a string consisting of 1-2 uppercase characters A-Z and or numeric characters 0-9. ||[F1_101](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_101.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Network Time Errors`** ||||
-| 110  | Network:startDate is required. ||[F1_110](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_110.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 111  | Network:startDate must occur before Network:endDate if Network:endDate is available. ||[F1_111](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_111.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 110  | Network:startDate is required and must occur before Network:endDate if Network:endDate is available. ||[F1_110](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_110.xml), [F2_110](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F2_110.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 111  ||||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 112  | Network:Epoch must encompass all subordinate Station:Epoch [Epoch=startDate-endDate]. ||[F1_112](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_112.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **Station Level Validation** ||||
@@ -18,10 +18,9 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 201  | Station:Code must be assigned a string consisting of 1-5 uppercase characters A-Z and or numeric characters 0-9. ||[F1_201](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_201.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Station Time Errors`** ||||
-| 210  | Station:startDate is required. ||[F1_210](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_210.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 211  | Station:startDate must occur before Station:endDate if Station:endDate is available. ||[F1_211](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_211.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 210  | Station:startDate is required and must occur before Station:endDate if Station:endDate is available. ||[F1_210](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_210.xml), [F2_210](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F2_210.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 211  |  |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 212  | Station:Epoch must encompass all subordinate Channel:Epoch [Epoch=startDate-endDate]. ||[F1_212](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_212.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 213  | Station:CreationDate is required. ||[F1_213](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_213.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Station Position Errors`** ||||
 | 220  | Station:Latitude must be assigned a value that is not 0 and between -90 and 90. ||[F1_220](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_220.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
