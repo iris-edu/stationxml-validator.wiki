@@ -3,7 +3,7 @@ The following chart outlines the various code numbers and associated rules used 
 Also included are the filenames for test cases that correspond to a specific rule. 
 
 | Error Code | Rule Description          | Restrictions/ Dependencies | Test Case Fail | Test Case Pass |
-|:----:|----------------|---|:--------:|:--------:|
+|:----:|----------------|---|:-------:|:--------:|
 |      | **Network Level Validation**     ||||
 |      | **`Network Definition Errors`** ||||
 | 101  | Network:Code must be assigned a string consisting of 1-2 uppercase characters A-Z and or numeric characters 0-9. ||[F1_101](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_101.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
@@ -37,8 +37,8 @@ Also included are the filenames for test cases that correspond to a specific rul
 | 305  | If Channel:SampleRate equals 0 then Response information should not be included. [411, 421] ||[F1_305](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_305.xml), [F2_305](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F2_305.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml), [P1_305](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/P1_305.xml)|
 ||||||
 |      | **`Channel Time Errors`** ||||
-| 310  | Channel:startDate is required. ||[F1_310](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_310.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 311  | Channel:startDate must occur before Channel:endDate if Channel:endDate is available. ||[F1_311](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_311.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 310  | Channel:startDate is required and must occur before Channel:endDate if Channel:endDate is available. ||[F1_310](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_310.xml), [F2_310](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F2_310.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 311  |  |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Channel Position Errors`** ||||
 | 320  | Channel:Latitude must be assigned a value that is not 0 and between -90 and 90. ||[F1_320](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Channel_300/F1_320.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
