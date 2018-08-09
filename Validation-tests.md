@@ -10,7 +10,7 @@ Also included are the filenames for test cases that correspond to a specific rul
 ||||||
 |      | **`Network Time Errors`** ||||
 | 110  | Network:startDate is required and must occur before Network:endDate if Network:endDate is available. ||[F1_110](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_110.xml), [F2_110](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F2_110.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 111  | Station:Epoch cannot be partly concurrent with any other Station:Epoch encompassed in parent Network:Epoch. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 111  | Station:Epoch cannot be partly concurrent with any other Station:Epoch encompassed in parent Network:Epoch. ||[F1_111](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_111.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 112  | Network:Epoch must encompass all subordinate Station:Epoch [Epoch=startDate-endDate]. ||[F1_112](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Network_100/F1_112.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **Station Level Validation** ||||
@@ -19,7 +19,7 @@ Also included are the filenames for test cases that correspond to a specific rul
 ||||||
 |      | **`Station Time Errors`** ||||
 | 210  | Station:startDate is required and must occur before Station:endDate if Station:endDate is available. ||[F1_210](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_210.xml), [F2_210](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F2_210.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
-| 211  | Channel:Epoch cannot be partly concurrent with any other Channel:Epoch encompassed in parent Station:Epoch. |||[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 211  | Channel:Epoch cannot be partly concurrent with any other Channel:Epoch encompassed in parent Station:Epoch. ||[F1_211](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_211.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 | 212  | Station:Epoch must encompass all subordinate Channel:Epoch [Epoch=startDate-endDate]. ||[F1_212](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Station_200/F1_212.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Station Position Errors`** ||||
