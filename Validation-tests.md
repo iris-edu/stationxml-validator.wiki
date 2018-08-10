@@ -1,6 +1,6 @@
 # Rule Set Developed 08/2018
-The following chart outlines the various code numbers and associated rules used by the StationXML-Validator.
-Also included are the filenames for test cases that correspond to a specific rule. 
+The following chart outlines the various code numbers and associated rules used by the StationXML-Validator. Associated rules are denoted by [###] at the end of each rule description.
+Also, included are the filenames for test cases that correspond to a specific rule. 
 
 | Error Code | Rule Description          | Restrictions | Test Case Fail | Test Case Pass |
 |:----:|----------------|---|:-------:|:--------:|
