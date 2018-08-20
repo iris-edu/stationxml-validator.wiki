@@ -18,11 +18,11 @@ If you wish to compile you can download the source code and follow the [instruct
 
 The command line version of the Validator requires [Java](https://www.java.com/).  A usage message will be printed if no arguments are supplied:
 
-    java -jar stationxml-validator-1.0.2.jar
+    java -jar station-xml-validator-1.5.9.3.jar
 
 To validate a StationXML file simply provide the name of the StationXML formatted document on the command line:
 
-    java -jar stationxml-validator-1.0.2.jar IU.ANMO.00.BHZ.xml
+    java -jar station-xml-validator-1.5.9.3.jar IU.ANMO.00.BHZ.xml
 
 ## Validation tests
 
@@ -46,4 +46,3 @@ The build the command line validator from source code you will need a working Ja
 
 
 The resulting jar is under the _target_ directory, e.g. stationxml-validtor-<version>.jar
-
