@@ -24,7 +24,18 @@ To validate a StationXML file simply provide the name of the StationXML formatte
 
     java -jar station-xml-validator-1.5.9.3.jar IU.ANMO.00.BHZ.xml
 
-The Validator accepts dataless seed files as input arguments. If dataless files are provided, the Validator automatically converters these files to station-xml and performs a validation. Users interested in generating StationXML formatted metadata from dataless seed files should refer to the [stationxml-seed-converter](https://github.com/iris-edu/stationxml-seed-converter).      
+The Validator accepts dataless seed files as input arguments. If dataless files are provided, the Validator automatically converters these files to station-xml and performs a validation.
+
+    java -jar station-xml-validator-1.5.9.3.jar IU.ANMO.00.BHZ.dataless
+
+Users interested in generating StationXML formatted metadata from dataless seed files should refer to the [stationxml-seed-converter](https://github.com/iris-edu/stationxml-seed-converter).
+
+The Validator has options for formatting results. By default, the validator returns html. For viewing results quickly the argument `--format report` is helpful and returns text output to the terminal.
+
+    java -jar station-xml-validator-1.5.9.3.jar IU.ANMO.00.BHZ.xml --format report
+
+Refer to the usage message for more arguments. 
+
 
 ## Validation tests
 
@@ -40,7 +51,7 @@ The Validator includes a rule to check the unit names specified in StationXML me
 
 ## Building the command line validator from source
 
-The build the command line validator from source code you will need a working Java Development Kit (JDK) and [Apache Maven](https://maven.apache.org/).  The validator can be built using these steps:
+The build the command line validator from source code you will need a working Java Development Kit (JDK 1.8) and [Apache Maven](https://maven.apache.org/).  The validator can be built using these steps:
 
 1. Download source code and untar/unzip, either a [release](https://github.com/iris-edu/StationXML-Validator/releases) or clone the repository
 1. Change to the created StationXML-Validator-<version> directory
