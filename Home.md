@@ -24,6 +24,8 @@ To validate a StationXML file simply provide the name of the StationXML formatte
 
     java -jar station-xml-validator-1.5.9.3.jar IU.ANMO.00.BHZ.xml
 
+The Validator accepts dataless seed files as input arguments. If dataless files are provided, the Validator automatically converters these files to station-xml and performs a validation. Users interested in generating StationXML formatted metadata from dataless seed files should refer to the [stationxml-seed-converter](https://github.com/iris-edu/stationxml-seed-converter).      
+
 ## Validation tests
 
 The validator performs a number of tests starting with validation with the StationXML schema followed by a number of other tests to ensure completeness sufficient for long-term archiving.  All tests with descriptions are listed on the page below:
