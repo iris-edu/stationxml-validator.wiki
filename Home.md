@@ -20,7 +20,7 @@ The command line version of the Validator requires [Java](https://www.java.com/)
 
     java -jar station-xml-validator-1.5.9.3.jar
 
-To validate a StationXML file simply provide the name of the StationXML formatted document on the command line:
+To validate a StationXML file provide the name of the StationXML formatted document with the file extensaion .xml on the command line:
 
     java -jar station-xml-validator-1.5.9.3.jar IU.ANMO.00.BHZ.xml
 
