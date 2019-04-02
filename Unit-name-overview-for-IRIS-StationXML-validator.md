@@ -3,7 +3,7 @@ The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for spe
 * Use SI units, base or derivative, and their standard abbreviations whenever possible.  Spell out and avoid abbreviations of non-SI units.
 * Exponents for powers are specified with <b>\*\*</b>, e.g. "s\*\*2".
 * Use parentheses sparingly, only when FORTRAN-like precedence would not be correct.
-%* Unit definitions are singular, not plural.
+* Unit definitions are singular, not plural.
 * Unit names should not mix symbols and full names, use one or the other, e.g. use *m/s* or *meter/second* but not *meter/s* or *m/second*.
 * Units should be used case sensitively, using the case specified by SI rules.  Historically, in SEED, units are upper case.  For this reason validation will warn on case mismatches and only fail on complete mismatches.
 
@@ -13,36 +13,36 @@ These rules are intended as conventions for the unit name values, not necessaril
 
 Below are the common unit names checked by the IRIS validator.  The values are between double quotes and are in a list format to reduce human error when transferring to code.  We expect this list to grow as needed and conform to the rules above.
 
-    "meter", "meters", "m", "m/s", "m/s**2",
-    "centimeter", "centimeters", "cm", "cm/s", "cm/s**2",
-    "millimeter", "millimeters", "mm", "mm/s", "mm/s**2", "mm/hour",
-    "micrometer", "micrometers", "um", "um/s", "um/s**2",
-    "nanometer", "nanometers", "nm", "nm/s", "nm/s**2",
-    "second", "seconds", "s", "millisecond", "ms", 
+    "meter", "m", "m/s", "m/s**2",
+    "centimeter", "cm", "cm/s", "cm/s**2",
+    "millimeter", "mm", "mm/s", "mm/s**2", "mm/hour",
+    "micrometer", "um", "um/s", "um/s**2",
+    "nanometer", "nm", "nm/s", "nm/s**2",
+    "second", "s", "millisecond", "ms", 
     "microsecond", "us", "nanosecond", "ns",
-    "minute", "minutes", "min",
-    "hour", "hours",
-    "radian", "radians", "rad", "microradian", "microradians", "urad", 
-    "nanoradian", "nanoradians", "nrad",
+    "minute", "min",
+    "hour",
+    "radian", "rad", "microradian", "urad", 
+    "nanoradian", "nrad",
     "rad/s", "rad/s**2",
-    "degree", "degrees", "deg",
+    "degree", "deg",
     "kelvin", "K",
     "celsius", "degC",
     "candela", "cd",
-    "pascal", "pascals", "Pa", "kilopascal", "kilopascals", "kPa", 
-    "hectopascal", "hectopascals", "hPa",
-    "bar", "bars", "millibar", "millibars", "mbar",
-    "ampere", "amperes", "A", "milliamp", "milliamps", "mA",
-    "volt", "volts", "V", "millivolt", "millivolts", "mV", 
-    "microvolt", "microvolts", "uV",
+    "pascal", "Pa", "kilopascal", "kPa", 
+    "hectopascal", "hPa",
+    "bar", "bars", "millibar", "mbar",
+    "ampere", "amperes", "A", "milliamp", "mA",
+    "volt", "V", "millivolt", "mV", 
+    "microvolt", "uV",
     "ohm",
     "hertz", "Hz",
-    "newton", "newtons", "N",
-    "joule", "joules", "J",
+    "newton", "N",
+    "joule", "J",
     "tesla", "T", "nanotesla", "nT",
     "strain", "m/m", "m**3/m**3", "cm/cm", "mm/mm", "um/um", "nm/nm", 
     "microstrain",
-    "watt", "watts", "W", "milliwatt", "milliwatts", "mW",
+    "watt", "W", "milliwatt", "mW",
     "V/m",
     "W/m**2",
     "gap",
@@ -55,7 +55,7 @@ Below are the common unit names checked by the IRIS validator.  The values are b
     "unitless"
     "unknown", "UNKNOWN"
 
-[As of 2018-08-02]
+[As of 2019-04-02]
 ## SEED rules
 
 From the SEED 2.4 (August 2012) Manual, Blockette 34, field 4 (unit name) description:
