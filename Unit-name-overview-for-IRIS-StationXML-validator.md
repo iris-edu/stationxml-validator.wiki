@@ -52,8 +52,8 @@ Below are the common unit names checked by the IRIS validator.  The values are b
     "percent","%",
     "count","counts",
     "number",
-    "unitless"
-    "unknown", "UNKNOWN"
+    "unitless",
+    "unknown"
 
 [As of 2019-04-02]
 ## SEED rules
