@@ -12,7 +12,7 @@ Type: Categories of validation rules
 * Warning: IF Warning==TRUE then Return message and PASS else PASS
 
 Restriction: Classes of StationXML that are not subject to specific validation rules
-* C1: State of Health Channel:Codes do not trigger rules containing C1 restrictions
+* C1: State of Health Channel:Codes do not trigger rules containing C1 restrictions. Refer to the Restrictions page.
 * C2: Health, Flag and Maintenance Channel:Types do not trigger rules containing C2 restrictions
 * R1: InstrumentPolynomial Responses do not trigger rules containing R1 restrictions
 
