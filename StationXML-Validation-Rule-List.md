@@ -9,7 +9,7 @@ Rules ID: Rule indexing that follows the StationXML hierarchical structure, orga
 
 Type: Categories of validation rules
 * Error: IF Error==False then document is invalid. 
-* Warning: IF Warning==TRUE then Return message AND PASS ELSE PASS
+* Warning: IF Warning==TRUE then Return message and PASS else PASS
 
 Restriction: Classes of StationXML that are not subject to specific validation rules
 * C1: State of Health Channel:Codes do not trigger rules containing C1 restrictions
