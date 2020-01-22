@@ -48,7 +48,7 @@ Updated:01/21/2020
 |      | **`Station Time Errors`** ||||
 | 210  | Station:startDate must be included and must occur before Station:endDate if included. [112, 212] |Error||[F1_210](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_210.xml), [F2_210](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F2_210.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 | 211  | Channel:Epoch cannot be partly concurrent with any other Channel:Epoch encompassed in parent Station:Epoch. |Error||[F1_211](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_211.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
-| 212  | Station:Epoch must encompass all subordinate Channel:Epoch [Epoch=startDate-endDate]. [210]|Error||[F1_212](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_212.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
+| 212  | Station:Epoch must encompass all subordinate Channel:Epoch. [210]|Error||[F1_212](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_212.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 ||||||
 |      | **`Station Position Errors`** ||||
 | 220  | Station:Latitude must be assigned a value between -90 and 90. |Error||[F1_220](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_220.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
