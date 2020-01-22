@@ -34,7 +34,7 @@ Updated:01/21/2020
 |:----:|-------------|:--:|:---:|:---:|:--:|
 |      | **Network Level Validation**     |||||
 |      | **`Network Definition Errors`** |||||
-| 101  | Network:Code must be assigned a string consisting of 1-2 uppercase A-Z and or numeric 0-9 characters. |Error||[F1_101](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_101.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
+| 101  | Network:Code must be assigned a string consisting of 1-2 uppercase A-Z and numeric 0-9 characters. |Error||[F1_101](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_101.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 ||||||
 |      | **`Network Time Errors`** ||||
 | 110  | If Network:startDate is included then it must occur before Network:endDate if included.  [112] |Error||[F1_110](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_110.xml), [F2_110](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F2_110.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
@@ -43,7 +43,7 @@ Updated:01/21/2020
 ||||||
 |      | **Station Level Validation** ||||
 |      | **`Station Definition Errors`** ||||
-| 201  | Station:Code must be assigned a string consisting of 1-5 uppercase A-Z and or numeric 0-9 characters. |Error||[F1_201](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_201.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
+| 201  | Station:Code must be assigned a string consisting of 1-5 uppercase A-Z and numeric 0-9 characters. |Error||[F1_201](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_201.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/Validator_TestSuite/Pass/Validator_Pass.xml)|
 ||||||
 |      | **`Station Time Errors`** ||||
 | 210  | Station:startDate must be included and must occur before Station:endDate if included. [112, 212] |Error||[F1_210](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_210.xml), [F2_210](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F2_210.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
@@ -56,7 +56,7 @@ Updated:01/21/2020
 ||||||
 |      | **Channel level validation** ||||
 |      | **`Channel Definition Errors`** ||||
-| 301  | Channel:Code must be assigned a string consisting of 3 uppercase A-Z and or numeric 0-9 characters. |Error||[F1_301](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_301.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
+| 301  | Channel:Code must be assigned a string consisting of 3 uppercase A-Z and numeric 0-9 characters. |Error||[F1_301](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_301.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 | 302  | Channel:locationCode must be assigned a string consisting of 1-2 uppercase A-Z and or numeric 0-9 characters OR 2 whitespace characters OR --.|Error||[F1_302](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_302.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 | 303  | If CalibrationUnits are included then CalibrationUnits:Name must be assigned a value from the [IRIS StationXML Unit dictionary](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator), case inconsistencies trigger warnings. |Error||[F1_303](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_303)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 | 304  | Channel:Sensor:Description must be included and assigned a string consisting of 1 <= case insensitive A-Z and or numeric 0-9 characters. |Error||[F1_304](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_304.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
