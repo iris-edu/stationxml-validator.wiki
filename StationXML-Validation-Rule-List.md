@@ -8,7 +8,7 @@ Rules ID: Rule indexing that follows the StationXML hierarchical structure, orga
 * Level 400: Rules that apply to Response level
 
 Type: Categories of validation rules
-* Error: IF Error==False then document is invalid. 
+* Error: IF Error==False then document is invalid
 * Warning: IF Warning==TRUE then Return message and PASS else PASS
 
 Restriction: Classes of StationXML that are not subject to specific validation rules
