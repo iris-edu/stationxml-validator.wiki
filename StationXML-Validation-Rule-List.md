@@ -28,7 +28,7 @@ DICTIONARY: External reference, such as the units name list
 
 [###] at end of rule descriptions denote rules that can concurrently trigger
 
-Updated:01/21/2020
+Updated:02/03/2020
 
 | Rule ID | Rule Description          |Type| Restrictions | Test Case Fail | Test Case Pass |
 |:----:|-------------|:--:|:---:|:---:|:--:|
