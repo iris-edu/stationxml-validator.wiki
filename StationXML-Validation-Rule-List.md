@@ -1,4 +1,4 @@
-# Rule Set Updated 02/2020
+# Rule Set Updated 04/2020
 Enforces FDSN StationXML Schema Version 1.1 Compliance
 
 Rules ID: Rule indexing that follows the StationXML hierarchical structure, organized by level
