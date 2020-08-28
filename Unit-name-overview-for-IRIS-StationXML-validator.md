@@ -2,6 +2,7 @@ The [SEED Manual](http://www.fdsn.org/publications/) provides guidelines for spe
 
 * Use SI units, base or derivative, and their standard abbreviations whenever possible.  Spell out and avoid abbreviations of non-SI units.
 * Exponents for powers are specified with <b>\*\*</b>, e.g. "s\*\*2".
+* Multiplication is specified using <b>\*</b> while division is specified with \/ E.g. hit\/(cm<b>\*\*</b>2<b>\*</b>hour).
 * Use parentheses sparingly, only when FORTRAN-like precedence would not be correct.
 * Unit definitions are singular, not plural.
 * Unit names should not mix symbols and full names, use one or the other, e.g. use *m/s* or *meter/second* but not *meter/s* or *m/second*.
