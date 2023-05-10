@@ -1,4 +1,4 @@
-# Rule Set Updated 04/2020
+# Rule Set Updated 05/2023
 Enforces FDSN StationXML Schema Version 1.1 Compliance
 
 Rules ID: Rule indexing that follows the StationXML hierarchical structure, organized by level
@@ -59,7 +59,7 @@ Updated:02/03/2020
 | 301  | Channel:Code must be assigned a string consisting of 3 uppercase A-Z and numeric 0-9 characters. |Error||[F1_301](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_301.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 | 302  | Channel:locationCode must be assigned a string consisting of 0-2 uppercase A-Z and numeric 0-9 characters OR 2 whitespace characters OR --.|Error||[F1_302](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_302.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 | 303  | If CalibrationUnits are included then CalibrationUnits:Name must be assigned a value from the [IRIS StationXML Unit dictionary](https://github.com/iris-edu/StationXML-Validator/wiki/Unit-name-overview-for-IRIS-StationXML-validator), case inconsistencies trigger warnings. |Error||[F1_303](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_303)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
-| 304  | Channel:Sensor:Description must be included and assigned a string consisting of 1 <= case insensitive A-Z and numeric 0-9 characters. |Error||[F1_304](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_304.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
+| 304  | Channel:Sensor:Description must be included and assigned a string consisting of 1 <= case insensitive A-Z and numeric 0-9 characters. |Warning||[F1_304](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_304.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml)|
 | 305  | If Channel:SampleRate equals 0 or is not included then Response must not be included.<details>**IF** Channel:SampleRate == (0.0 **OR IS NOT INCLUDED**) **THEN** Response must **NOT** be **INCLUDED**</details> |Warning||[F1_305](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F1_305.xml), [F2_305](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/F2_305.xml)|[PASS](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/Validator_Pass.xml), [P1_305](https://github.com/iris-edu/StationXML-Validator/blob/master/src/test/resources/P1_305.xml)|
 ||||||
 |      | **`Channel Time Errors`** ||||
