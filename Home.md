@@ -59,7 +59,7 @@ Users interested in generating stationXML formatted metadata from dataless SEED 
 
 The validator performs a number of tests starting with validation of the StationXML schema followed by a number of other tests to ensure completeness sufficient for long-term archiving.  All tests with descriptions are listed on the wiki pages:
 
-[[Validation tests]]
+[Validation tests](https://github.com/iris-edu/stationxml-validator/wiki/StationXML-Validation-Rule-List)
 
 ## Convention for Units
 
